@@ -15,6 +15,9 @@ We only need to build `blockly_compressed.js`, `blocks_compressed.js`, and `ardu
 ## Adding Blocks and Making Changes
 Refer back to the original ArduBlockly's [wiki](https://github.com/carlosperate/ardublockly/wiki) for info.
 
+## CASMM Specific Codes
+Some changes made to the library are specific for integration with CASMM and does not apply to the general use case of ardublockly. These codes have be found by searching for '//@CASMM' comments.
+
 ## Future-Proofing Concerns
 The main concern is the use of Google's cloud closure compiler.
   
